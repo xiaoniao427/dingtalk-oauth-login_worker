@@ -1,0 +1,9 @@
+name = "oauth-relay"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+# API_KEY 用 `wrangler secret put API_KEY` 注入，不要写进本文件
+
+[[kv_namespaces]]
+binding = "AUTH_KV"
+id = "你的_KV_namespace_id"
